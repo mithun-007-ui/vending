@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vending Machine</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 id="vending-machine-title">Vending Machine</h2>
+
+    <!-- Products Section -->
+    <div id="products">
+        <!-- Chips -->
+        <div class="product-card">
+            <img src="download (2).jpeg" alt="Chips" class="product-image">
+            <h3>Coke - ₹30</h3>
+            <p>Available: <span id="stock-chips">10</span></p>
+            <label>Quantity: <input type="number" id="qty-chips" min="0" value="0" max="10"></label>
+            <button onclick="addItem('Chips', 30)">Add</button>
+        </div>
+
+        <!-- KitKat Chocolate -->
+        <div class="product-card">
+            <img src="download (3).jpeg" alt="KitKat" class="product-image">
+            <h3>sprite - ₹20</h3>
+            <p>Available: <span id="stock-chocolate">10</span></p>
+            <label>Quantity: <input type="number" id="qty-chocolate" min="0" value="0" max="10"></label>
+            <button onclick="addItem('Chocolate', 20)">Add</button>
+        </div>
+
+        <!-- Juice -->
+        <div class="product-card">
+            <img src="download (5).jpeg" alt="Juice" class="product-image">
+            <h3>chips - ₹25</h3>
+            <p>Available: <span id="stock-juice">10</span></p>
+            <label>Quantity: <input type="number" id="qty-juice" min="0" value="0" max="10"></label>
+            <button onclick="addItem('Juice', 25)">add</button>
+        </div>
+
+        <!-- Biscuits -->
+        <div class="product-card">
+            <img src="download (6).jpeg" alt="Biscuits" class="product-image">
+            <h3>Biscuits - ₹10</h3>
+            <p>Available: <span id="stock-biscuits">10</span></p>
+            <label>Quantity: <input type="number" id="qty-biscuits" min="0" value="0" max="10"></label>
+            <button onclick="addItem('Biscuits', 10)">Add Biscuits</button>
+        </div>
+    </div>
+
+    <!-- Cart and Payment Section -->
+    <div id="cartpay">
+        <!-- Cart -->
+        <div id="cart-div">
+            <h4>Cart:</h4>
+            <ul id="cart"></ul>
+            <p>Total: ₹<span id="total">0</span></p>
+            <label>Discount code: <input id="code" placeholder="Enter discount code"></label>
+            <button onclick="applyDisc()">Apply</button>
+        </div>
+
+
+    </div>
+    <div id="payment-div">
+    <h4>Payment Section</h4>
+    <p>Username: <input id="user" type="text"></p>
+    <p>Password: <input id="pass" type="password"></p>
+    <p>Payment Method:</p>
+    <label><input type="radio" name="pay" value="GPay"> GPay</label>
+    <label><input type="radio" name="pay" value="Cash"> Cash</label>
+    <button id="pay-btn" onclick="pay()">Pay</button>
+</div>
+
+    <p id="msg"></p>
+
+</body>
+</html>

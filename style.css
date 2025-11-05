@@ -1,0 +1,147 @@
+/* Title */
+#vending-machine-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Products Grid */
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+/* Individual Product Card */
+.product-card {
+    width: 260px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 16px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Product Images */
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Product Name and Price */
+.product-card h3 {
+    margin: 10px 0;
+    font-size: 1.2rem;
+    color: #444;
+}
+
+.product-card p {
+    margin: 6px 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Quantity Input */
+.product-card input[type="number"] {
+    width: 60px;
+    padding: 4px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* Buttons */
+.product-card button,
+#cart-div button,
+#payment-div button {
+    padding: 8px 16px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.product-card button:hover,
+#cart-div button:hover,
+#payment-div button:hover {
+    background-color: #45a049;
+}
+
+/* Cart and Payment Section */
+#cartpay {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+#cart-div,
+#payment-div {
+    width: 400px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Cart List */
+#cart-div ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#cart-div li {
+    margin: 5px 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Inputs inside Cart and Payment */
+#cart-div input,
+#payment-div input {
+    padding: 6px 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 90%;
+    margin: 5px 0;
+}
+
+/* Payment Radio Buttons */
+#payment-div label {
+    display: block;
+    margin: 5px 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Total Text */
+#cart-div p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Message */
+#msg {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1rem;
+    color: red;
+}
